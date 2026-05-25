@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio IT | Dark Luxury</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter untuk tampilan modern dan bersih -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Konfigurasi kustom Tailwind untuk tema -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        darkBg: '#0b0f19', // Slate sangat gelap
+                        darkCard: '#111827',
+                        accentStart: '#22d3ee', // Cyan 400
+                        accentEnd: '#3b82f6',   // Blue 500
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        /* Tambahan CSS khusus untuk efek glow yang halus */
+        .glow-hover:hover {
+            box-shadow: 0 0 25px rgba(34, 211, 238, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-darkBg text-slate-300 font-sans antialiased selection:bg-cyan-500/30 selection:text-cyan-200">
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="sticky top-0 z-50 w-full backdrop-blur-md bg-darkBg/80 border-b border-slate-800 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="#" class="text-2xl font-bold tracking-tighter text-white">
+                        Pahri<span class="text-transparent bg-clip-text bg-gradient-to-r from-accentStart to-accentEnd">ady.</span>
+                    </a>
+                </div>
+                <!-- Navigasi Desktop -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#beranda" class="hover:text-white transition-colors px-3 py-2 text-sm font-medium">Beranda</a>
+                        <a href="#keahlian" class="hover:text-white transition-colors px-3 py-2 text-sm font-medium">Keahlian</a>
+                        <a href="#portofolio" class="hover:text-white transition-colors px-3 py-2 text-sm font-medium">Portofolio</a>
+                        <a href="#kontak" class="hover:text-white transition-colors px-3 py-2 text-sm font-medium">Kontak</a>
+                    </div>
+                </div>
+                <!-- Tombol Menu Mobile (Hanya visualisasi sederhana) -->
+                <div class="md:hidden flex items-center">
+                    <button class="text-slate-300 hover:text-white p-2">
+                        <i data-lucide="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section id="beranda" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <!-- Efek cahaya latar belakang (ambient light) -->
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-accentStart/20 rounded-full blur-[120px] -z-10 pointer-events-none"></div>
+        
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center">
+            <p class="text-accentStart font-medium tracking-wide uppercase mb-4 text-sm lg:text-base">Spesialis Rekayasa Perangkat Lunak</p>
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold text-white tracking-tight mb-6 leading-tight">
+                Membangun <br class="hidden md:block" />
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-accentStart to-accentEnd">
+                    Solusi Digital
+                </span> yang Skalabel
+            </h1>
+            <p class="mt-4 max-w-2xl mx-auto text-lg md:text-xl text-slate-400 mb-10 leading-relaxed">
+                Saya seorang profesional IT yang berdedikasi merancang arsitektur sistem backend yang tangguh, antarmuka pengguna yang elegan, dan infrastruktur cloud yang aman untuk bisnis masa depan.
+            </p>
+            <div class="flex justify-center gap-4">
+                <a href="#portofolio" class="px-8 py-3 rounded-full bg-white text-darkBg font-semibold hover:bg-slate-200 transition-colors flex items-center gap-2">
+                    Lihat Proyek <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+                <a href="#kontak" class="px-8 py-3 rounded-full bg-slate-800 text-white font-semibold hover:bg-slate-700 border border-slate-700 transition-colors">
+                    Hubungi Saya
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= KEAHLIAN / LAYANAN SECTION ================= -->
+    <section id="keahlian" class="py-24 bg-darkBg border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="mb-16 md:text-center">
+                <h2 class="text-3xl font-bold text-white tracking-tight sm:text-4xl mb-4">Keahlian & Layanan</h2>
+                <p class="text-slate-400 max-w-2xl mx-auto">Pendekatan holistik dalam memecahkan masalah teknis, dari kode tingkat dasar hingga infrastruktur cloud.</p>
+            </div>
+
+            <!-- Grid 3 Kolom -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="group bg-darkCard border border-slate-800 p-8 rounded-2xl hover:border-accentStart/50 transition-all duration-300 glow-hover">
+                    <div class="w-12 h-12 rounded-xl bg-slate-800 border border-slate-700 flex items-center justify-center mb-6 text-accentStart group-hover:scale-110 transition-transform duration-300">
+                        <i data-lucide="layout-template"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-3">Pengembangan Full-Stack</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Membangun aplikasi web responsif dan interaktif menggunakan ekosistem React (Next.js) dengan backend Node.js dan database PostgreSQL.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="group bg-darkCard border border-slate-800 p-8 rounded-2xl hover:border-accentEnd/50 transition-all duration-300 glow-hover">
+                    <div class="w-12 h-12 rounded-xl bg-slate-800 border border-slate-700 flex items-center justify-center mb-6 text-accentEnd group-hover:scale-110 transition-transform duration-300">
+                        <i data-lucide="cloud-cog"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-3">Arsitektur Cloud</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Merancang dan mengelola infrastruktur berbasis AWS dan Docker. Fokus pada skalabilitas tinggi, CI/CD, dan optimasi performa server.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="group bg-darkCard border border-slate-800 p-8 rounded-2xl hover:border-accentStart/50 transition-all duration-300 glow-hover">
+                    <div class="w-12 h-12 rounded-xl bg-slate-800 border border-slate-700 flex items-center justify-center mb-6 text-accentStart group-hover:scale-110 transition-transform duration-300">
+                        <i data-lucide="shield-check"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-3">Keamanan Siber Dasar</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Penerapan enkripsi data, manajemen autentikasi (OAuth/JWT), dan audit kode untuk memastikan aplikasi aman dari kerentanan umum.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PORTOFOLIO SECTION ================= -->
+    <section id="portofolio" class="py-24 bg-darkBg border-t border-slate-900 relative">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="mb-16 md:text-center">
+                <h2 class="text-3xl font-bold text-white tracking-tight sm:text-4xl mb-4">Portofolio Pilihan</h2>
+                <p class="text-slate-400 max-w-2xl mx-auto">Beberapa karya nyata yang mendemonstrasikan penyelesaian masalah teknis secara elegan.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 text-left">
+                <!-- Proyek 1 -->
+                <div class="group rounded-2xl overflow-hidden border border-slate-800 bg-darkCard hover:border-slate-700 transition-colors">
+                    <!-- Placeholder Gambar Portofolio -->
+                    <div class="h-48 w-full bg-slate-800 relative overflow-hidden flex items-center justify-center">
+                        <div class="absolute inset-0 bg-gradient-to-br from-slate-800 to-slate-900 group-hover:scale-105 transition-transform duration-500"></div>
+                        <i data-lucide="bar-chart-3" class="w-16 h-16 text-slate-700 relative z-10"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex gap-2 mb-4">
+                            <span class="text-xs font-semibold px-2.5 py-0.5 rounded bg-blue-900/50 text-blue-300 border border-blue-800/50">FinTech</span>
+                            <span class="text-xs font-semibold px-2.5 py-0.5 rounded bg-slate-800 text-slate-300">React</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-accentStart transition-colors">Nexus Analytics Dashboard</h3>
+                        <p class="text-sm text-slate-400 mb-4 line-clamp-3">
+                            Platform analitik keuangan real-time untuk klien institusi. Memproses lebih dari 10.000 transaksi per detik menggunakan arsitektur event-driven.
+                        </p>
+                        <a href="#" class="inline-flex items-center text-sm font-medium text-accentStart hover:text-white transition-colors">
+                            Detail Kasus <i data-lucide="chevron-right" class="w-4 h-4 ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Proyek 2 -->
+                <div class="group rounded-2xl overflow-hidden border border-slate-800 bg-darkCard hover:border-slate-700 transition-colors">
+                    <div class="h-48 w-full bg-slate-800 relative overflow-hidden flex items-center justify-center">
+                        <div class="absolute inset-0 bg-gradient-to-br from-slate-800 to-slate-900 group-hover:scale-105 transition-transform duration-500"></div>
+                        <i data-lucide="shopping-cart" class="w-16 h-16 text-slate-700 relative z-10"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex gap-2 mb-4">
+                            <span class="text-xs font-semibold px-2.5 py-0.5 rounded bg-emerald-900/50 text-emerald-300 border border-emerald-800/50">E-Commerce</span>
+                            <span class="text-xs font-semibold px-2.5 py-0.5 rounded bg-slate-800 text-slate-300">Golang</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-accentStart transition-colors">OmniStore API Core</h3>
+                        <p class="text-sm text-slate-400 mb-4 line-clamp-3">
+                            Backend mikroservis tangguh untuk platform e-commerce regional. Meningkatkan kecepatan respons API sebesar 40% dan mengoptimalkan query database.
+                        </p>
+                        <a href="#" class="inline-flex items-center text-sm font-medium text-accentStart hover:text-white transition-colors">
+                            Detail Kasus <i data-lucide="chevron-right" class="w-4 h-4 ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Proyek 3 -->
+                <div class="group rounded-2xl overflow-hidden border border-slate-800 bg-darkCard hover:border-slate-700 transition-colors">
+                    <div class="h-48 w-full bg-slate-800 relative overflow-hidden flex items-center justify-center">
+                        <div class="absolute inset-0 bg-gradient-to-br from-slate-800 to-slate-900 group-hover:scale-105 transition-transform duration-500"></div>
+                        <i data-lucide="fingerprint" class="w-16 h-16 text-slate-700 relative z-10"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex gap-2 mb-4">
+                            <span class="text-xs font-semibold px-2.5 py-0.5 rounded bg-purple-900/50 text-purple-300 border border-purple-800/50">Security</span>
+                            <span class="text-xs font-semibold px-2.5 py-0.5 rounded bg-slate-800 text-slate-300">Node.js</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-accentStart transition-colors">AuthGuard SSO</h3>
+                        <p class="text-sm text-slate-400 mb-4 line-clamp-3">
+                            Sistem Single Sign-On kustom perusahaan dengan enkripsi end-to-end, autentikasi multi-faktor (MFA), dan log aktivitas untuk kepatuhan SOC2.
+                        </p>
+                        <a href="#" class="inline-flex items-center text-sm font-medium text-accentStart hover:text-white transition-colors">
+                            Detail Kasus <i data-lucide="chevron-right" class="w-4 h-4 ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= KONTAK SECTION ================= -->
+    <section id="kontak" class="py-24 bg-darkBg border-t border-slate-900">
+        <div class="max-w-3xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold text-white tracking-tight sm:text-4xl mb-6">Mari Membangun Sesuatu Bersama</h2>
+            <p class="text-slate-400 mb-10 text-lg">
+                Saya selalu terbuka untuk mendiskusikan proyek baru, ide kreatif, atau peluang untuk menjadi bagian dari visi teknologi Anda. Sapa saya melalui email.
+            </p>
+            
+            <!-- Tombol Kirim Email -->
+            <a href="mailto:halo@emailanda.com" class="inline-flex items-center justify-center gap-3 px-8 py-4 text-base font-semibold text-white transition-all duration-300 bg-gradient-to-r from-accentStart to-accentEnd rounded-full hover:shadow-[0_0_30px_rgba(34,211,238,0.4)] hover:scale-105">
+                <i data-lucide="mail" class="w-5 h-5"></i>
+                Kirim Pesan Email
+            </a>
+            
+            <!-- Link Sosial Media Bawah -->
+            <div class="mt-16 pt-8 border-t border-slate-800 flex items-center justify-center gap-6">
+                <a href="#" class="text-slate-500 hover:text-white transition-colors"><i data-lucide="github"></i></a>
+                <a href="#" class="text-slate-500 hover:text-white transition-colors"><i data-lucide="linkedin"></i></a>
+                <a href="#" class="text-slate-500 hover:text-white transition-colors"><i data-lucide="twitter"></i></a>
+            </div>
+            <p class="mt-8 text-sm text-slate-600">
+                &copy; 2026 DevCore Portfolio. All rights reserved.
+            </p>
+        </div>
+    </section>
+
+    <!-- Script inisialisasi Lucide Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
